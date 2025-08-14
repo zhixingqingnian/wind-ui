@@ -1,0 +1,77 @@
+@use "./var.scss" as *;
+.w-button {
+  display: inline-block;
+  width: fit-content;
+  padding: 3px 13px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  border-radius: 3px;
+  user-select: none;
+  cursor: pointer;
+  margin: 5px;
+  .w-button__text {
+    font-size: 14px;
+  }
+  &:hover {
+    filter: brightness(1.1);
+  }
+  &:active {
+    filter: brightness(0.9);
+  }
+  &.is-round {
+    border-radius: 36px;
+  }
+  &.is-disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+}
+.w-button--default {
+  border: 1px solid #e3e3e3;
+  .w-button__text {
+    color: #111;
+  }
+  &:hover {
+    filter: none;
+    background-color: $wind-primary--hover_color;
+    .w-button__text {
+      color: $wind-primary-color;
+    }
+  }
+  &:active {
+    filter: none;
+    border: 1px solid $wind-primary-color;
+  }
+}
+
+.w-button--primary {
+  background-color: $wind-primary-color;
+  .w-button__text {
+    color: #fff;
+  }
+}
+.w-button--success {
+  background-color: $wind-success-color;
+  .w-button__text {
+    color: #fff;
+  }
+}
+.w-button--info {
+  background-color: $wind-info-color;
+  .w-button__text {
+    color: #fff;
+  }
+}
+.w-button--warning {
+  background-color: $wind-warning-color;
+  .w-button__text {
+    color: #fff;
+  }
+}
+.w-button--danger {
+  background-color: $wind-danger-color;
+  .w-button__text {
+    color: #fff;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "wind-ui",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@wind-ui/components": "workspace:^",
+    "@wind-ui/hooks": "workspace:^",
+    "@wind-ui/theme": "workspace:^",
+    "@wind-ui/utils": "workspace:^"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
